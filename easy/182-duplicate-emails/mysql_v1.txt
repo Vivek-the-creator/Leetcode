@@ -1,0 +1,10 @@
+# Pushed: 2026-12-01 07:01:47 UTC
+# Difficulty: Easy
+# Runtime: 324 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+SELECT email AS Email
+FROM Person
+GROUP BY email
+HAVING COUNT(email) > 1
