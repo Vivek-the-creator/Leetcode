@@ -1,0 +1,16 @@
+# Pushed: 2026-12-12 04:42:10 UTC
+# Difficulty: Medium
+# Runtime: 387 ms
+# Memory: 0B
+
+CREATE FUNCTION getNthHighestSalary(N INT) RETURNS INT
+BEGIN
+    SET N = N - 1;
+
+    RETURN (
+        SELECT DISTINCT salary
+        FROM Employee
+        ORDER BY salary DESC
+        LIMIT 1 OFFSET N
+    );
+END
